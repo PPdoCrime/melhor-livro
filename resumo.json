@@ -1,25 +1,29 @@
 {
- "atualizado": "2026-11-29 14:55 (Brasília)",
+ "atualizado": "2026-11-29 21:23 (Brasília)",
  "janela_dias": 180,
- "eventos_lidos": 1331,
+ "eventos_lidos": 1334,
  "limite_atingido": false,
  "leitores": 43,
  "recente": {
   "ultimas_3h": {
-   "leitores_ativos": 0,
-   "aberturas": 0,
-   "chegaram_em": {},
+   "leitores_ativos": 1,
+   "aberturas": 1,
+   "chegaram_em": {
+    "prólogo": 1
+   },
    "leram_de_verdade": {},
    "minutos_lidos": 0.0,
-   "ultimo_evento": null
+   "ultimo_evento": "29/11 18:27"
   },
   "ultimas_24h": {
-   "leitores_ativos": 0,
-   "aberturas": 0,
-   "chegaram_em": {},
+   "leitores_ativos": 1,
+   "aberturas": 1,
+   "chegaram_em": {
+    "prólogo": 1
+   },
    "leram_de_verdade": {},
    "minutos_lidos": 0.0,
-   "ultimo_evento": null
+   "ultimo_evento": "29/11 18:27"
   }
  },
  "leitores_que_voltaram_outro_dia": 12,
@@ -508,21 +512,21 @@
  },
  "abertura": {
   "app": {
-   "navegador": 96
+   "navegador": 97
   },
   "tema": {
-   "claro": 53,
+   "claro": 54,
    "escuro": 43
   },
   "toque": {
-   "True": 65,
+   "True": 66,
    "False": 31
   },
   "origem": {
-   "direto": 96
+   "direto": 97
   },
   "entrou_por": {
-   "inicio": 80,
+   "inicio": 81,
    "#cap-1": 7,
    "#cap-2": 4,
    "#cap-7": 3,
@@ -530,17 +534,17 @@
    "#cap-4": 1
   },
   "retorno": {
-   "True": 53,
+   "True": 54,
    "False": 43
   },
   "versao": {
-   "v10": 40,
+   "v10": 41,
    "v6": 35,
    "v7": 20,
    "v9": 1
   },
   "largura": {
-   "361-430": 53,
+   "361-430": 54,
    "768+": 31,
    "431-767": 8,
    "até 360": 4
@@ -554,7 +558,7 @@
   "andando": 2.0
  },
  "saiu_do_app_por_capitulo": {
-  "prólogo": 44,
+  "prólogo": 45,
   "fim": 16,
   "cap 1": 9,
   "cap 4": 5,
@@ -803,6 +807,10 @@
   "2026-11-27": {
    "leitores": 1,
    "eventos": 18
+  },
+  "2026-11-29": {
+   "leitores": 1,
+   "eventos": 3
   }
  },
  "minutos_lidos_por_hora_do_dia": {
@@ -828,11 +836,11 @@
  },
  "erros_js": {},
  "eventos_por_tipo": {
-  "capitulo_chegou": 320,
+  "capitulo_chegou": 321,
   "capitulo_tempo": 225,
   "capitulo_concluido": 149,
-  "saiu_do_app": 128,
-  "livro_aberto": 96,
+  "saiu_do_app": 129,
+  "livro_aberto": 97,
   "voltou_ao_app": 61,
   "letra_miuda_vista": 47,
   "sessao_fim": 31,
