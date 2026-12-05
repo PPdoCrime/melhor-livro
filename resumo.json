@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04 19:33 (Brasília)",
+ "atualizado": "2026-12-05 04:56 (Brasília)",
  "janela_dias": 180,
  "eventos_lidos": 1352,
  "limite_atingido": false,
@@ -14,12 +14,12 @@
    "ultimo_evento": null
   },
   "ultimas_24h": {
-   "leitores_ativos": 1,
-   "aberturas": 1,
+   "leitores_ativos": 0,
+   "aberturas": 0,
    "chegaram_em": {},
    "leram_de_verdade": {},
    "minutos_lidos": 0.0,
-   "ultimo_evento": "03/12 22:17"
+   "ultimo_evento": null
   }
  },
  "leitores_que_voltaram_outro_dia": 12,
