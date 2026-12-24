@@ -1,4 +1,4 @@
-# Leitura do livro — 2026-12-23 22:30 (Brasília)
+# Leitura do livro — 2026-12-24 07:32 (Brasília)
 
 **43 leitores** (fora você e 5 robôs prováveis). 12 voltaram em outro dia.
 
