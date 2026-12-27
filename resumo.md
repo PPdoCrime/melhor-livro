@@ -1,4 +1,4 @@
-# Leitura do livro — 2026-12-27 10:28 (Brasília)
+# Leitura do livro — 2026-12-27 16:50 (Brasília)
 
 **45 leitores** (fora você e 5 robôs prováveis). 12 voltaram em outro dia.
 
@@ -6,8 +6,8 @@ Perfis: robo_provavel 5, so_abriu 10, so_rolou 6, folheou 13, leu_algum_trecho 1
 
 ## Agora
 
-- ultimas 3h: 1 leitores, 0.0 min lidos, chegaram em {'cap 4': 1}, leram de verdade –, último evento 27/12 08:00
-- ultimas 24h: 2 leitores, 32.7 min lidos, chegaram em {'prólogo': 2, 'cap 1': 1, 'cap 2': 1, 'cap 3': 1, 'cap 4': 2}, leram de verdade {'prólogo': 1, 'cap 1': 1, 'cap 2': 1, 'cap 3': 1, 'cap 4': 1}, último evento 27/12 08:00
+- ultimas 3h: 0 leitores, 0.0 min lidos, chegaram em –, leram de verdade –, último evento –
+- ultimas 24h: 2 leitores, 32.8 min lidos, chegaram em {'prólogo': 3, 'cap 1': 2, 'cap 2': 1, 'cap 3': 1, 'cap 4': 2}, leram de verdade {'prólogo': 1, 'cap 1': 1, 'cap 2': 1, 'cap 3': 1, 'cap 4': 1}, último evento 27/12 11:12
 
 ## Até onde chegaram
 
