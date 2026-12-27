@@ -1,39 +1,29 @@
 {
- "atualizado": "2026-12-27 02:53 (Brasília)",
+ "atualizado": "2026-12-27 10:28 (Brasília)",
  "janela_dias": 180,
- "eventos_lidos": 1425,
+ "eventos_lidos": 1427,
  "limite_atingido": false,
  "leitores": 45,
  "recente": {
   "ultimas_3h": {
-   "leitores_ativos": 2,
-   "aberturas": 2,
+   "leitores_ativos": 1,
+   "aberturas": 1,
    "chegaram_em": {
-    "prólogo": 2,
-    "cap 1": 1,
-    "cap 2": 1,
-    "cap 3": 1,
     "cap 4": 1
    },
-   "leram_de_verdade": {
-    "prólogo": 1,
-    "cap 1": 1,
-    "cap 2": 1,
-    "cap 3": 1,
-    "cap 4": 1
-   },
-   "minutos_lidos": 32.7,
-   "ultimo_evento": "27/12 01:31"
+   "leram_de_verdade": {},
+   "minutos_lidos": 0.0,
+   "ultimo_evento": "27/12 08:00"
   },
   "ultimas_24h": {
    "leitores_ativos": 2,
-   "aberturas": 2,
+   "aberturas": 3,
    "chegaram_em": {
     "prólogo": 2,
     "cap 1": 1,
     "cap 2": 1,
     "cap 3": 1,
-    "cap 4": 1
+    "cap 4": 2
    },
    "leram_de_verdade": {
     "prólogo": 1,
@@ -43,7 +33,7 @@
     "cap 4": 1
    },
    "minutos_lidos": 32.7,
-   "ultimo_evento": "27/12 01:31"
+   "ultimo_evento": "27/12 08:00"
   }
  },
  "leitores_que_voltaram_outro_dia": 12,
@@ -535,39 +525,39 @@
  },
  "abertura": {
   "app": {
-   "navegador": 107
+   "navegador": 108
   },
   "tema": {
    "claro": 57,
-   "escuro": 50
+   "escuro": 51
   },
   "toque": {
-   "True": 75,
+   "True": 76,
    "False": 32
   },
   "origem": {
-   "direto": 107
+   "direto": 108
   },
   "entrou_por": {
    "inicio": 90,
-   "#cap-1": 7,
+   "#cap-1": 8,
    "#cap-2": 5,
    "#cap-7": 3,
    "#letra-miuda": 1,
    "#cap-4": 1
   },
   "retorno": {
-   "True": 62,
+   "True": 63,
    "False": 45
   },
   "versao": {
-   "v10": 51,
+   "v10": 52,
    "v6": 35,
    "v7": 20,
    "v9": 1
   },
   "largura": {
-   "361-430": 63,
+   "361-430": 64,
    "768+": 32,
    "431-767": 8,
    "até 360": 4
@@ -853,7 +843,7 @@
   },
   "2026-12-27": {
    "leitores": 2,
-   "eventos": 60
+   "eventos": 62
   }
  },
  "minutos_lidos_por_hora_do_dia": {
@@ -879,11 +869,11 @@
  },
  "erros_js": {},
  "eventos_por_tipo": {
-  "capitulo_chegou": 334,
+  "capitulo_chegou": 335,
   "capitulo_tempo": 243,
   "capitulo_concluido": 152,
   "saiu_do_app": 151,
-  "livro_aberto": 107,
+  "livro_aberto": 108,
   "voltou_ao_app": 74,
   "letra_miuda_vista": 48,
   "sessao_fim": 32,
