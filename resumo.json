@@ -1,25 +1,49 @@
 {
- "atualizado": "2026-12-26 18:57 (Brasília)",
+ "atualizado": "2026-12-27 02:53 (Brasília)",
  "janela_dias": 180,
- "eventos_lidos": 1365,
+ "eventos_lidos": 1425,
  "limite_atingido": false,
- "leitores": 43,
+ "leitores": 45,
  "recente": {
   "ultimas_3h": {
-   "leitores_ativos": 0,
-   "aberturas": 0,
-   "chegaram_em": {},
-   "leram_de_verdade": {},
-   "minutos_lidos": 0.0,
-   "ultimo_evento": null
+   "leitores_ativos": 2,
+   "aberturas": 2,
+   "chegaram_em": {
+    "prólogo": 2,
+    "cap 1": 1,
+    "cap 2": 1,
+    "cap 3": 1,
+    "cap 4": 1
+   },
+   "leram_de_verdade": {
+    "prólogo": 1,
+    "cap 1": 1,
+    "cap 2": 1,
+    "cap 3": 1,
+    "cap 4": 1
+   },
+   "minutos_lidos": 32.7,
+   "ultimo_evento": "27/12 01:31"
   },
   "ultimas_24h": {
-   "leitores_ativos": 0,
-   "aberturas": 0,
-   "chegaram_em": {},
-   "leram_de_verdade": {},
-   "minutos_lidos": 0.0,
-   "ultimo_evento": null
+   "leitores_ativos": 2,
+   "aberturas": 2,
+   "chegaram_em": {
+    "prólogo": 2,
+    "cap 1": 1,
+    "cap 2": 1,
+    "cap 3": 1,
+    "cap 4": 1
+   },
+   "leram_de_verdade": {
+    "prólogo": 1,
+    "cap 1": 1,
+    "cap 2": 1,
+    "cap 3": 1,
+    "cap 4": 1
+   },
+   "minutos_lidos": 32.7,
+   "ultimo_evento": "27/12 01:31"
   }
  },
  "leitores_que_voltaram_outro_dia": 12,
@@ -30,7 +54,7 @@
   "v10,v6": 2,
   "v7": 6,
   "v10,v7": 1,
-  "v10": 12
+  "v10": 14
  },
  "robos_provaveis_excluidos": 5,
  "perfis": {
@@ -79,29 +103,30 @@
    }
   },
   "so_rolou": {
-   "n": 5,
+   "n": 6,
    "largura": {
     "768+": 3,
-    "361-430": 2
+    "361-430": 3
    },
    "altura": {
     "951-1400": 2,
     "701-950": 1,
-    "até 700": 2
+    "até 700": 3
    },
    "toque": {
     "False": 3,
-    "True": 2
+    "True": 3
    },
    "dias": {
     "2026-10-28": 1,
     "2026-10-29": 2,
     "2026-10-31": 1,
-    "2026-11-06": 1
+    "2026-11-06": 1,
+    "2026-12-27": 1
    },
    "convite": {
     "(sem)": 2,
-    "opiniao": 2,
+    "opiniao": 3,
     "v10": 1
    }
   },
@@ -133,19 +158,19 @@
    }
   },
   "leu_algum_trecho": {
-   "n": 15,
+   "n": 16,
    "largura": {
-    "361-430": 11,
+    "361-430": 12,
     "768+": 2,
     "até 360": 1,
     "431-767": 1
    },
    "altura": {
     "701-950": 11,
-    "até 700": 4
+    "até 700": 5
    },
    "toque": {
-    "True": 13,
+    "True": 14,
     "False": 2
    },
    "dias": {
@@ -155,21 +180,22 @@
     "2026-10-31": 1,
     "2026-11-02": 2,
     "2026-11-06": 1,
-    "2026-11-26": 1
+    "2026-11-26": 1,
+    "2026-12-27": 1
    },
    "convite": {
-    "opiniao": 13,
+    "opiniao": 14,
     "aposta": 1,
     "v10": 1
    }
   }
  },
  "leram_de_verdade_por_capitulo": {
-  "prólogo": 13,
-  "cap 1": 6,
-  "cap 2": 5,
-  "cap 3": 4,
-  "cap 4": 3,
+  "prólogo": 14,
+  "cap 1": 7,
+  "cap 2": 6,
+  "cap 3": 5,
+  "cap 4": 4,
   "cap 5": 3,
   "cap 6": 2,
   "cap 7": 3,
@@ -211,16 +237,16 @@
    "leram_cap1": 1
   },
   "v10": {
-   "leitores": 12,
+   "leitores": 14,
    "perfis": {
-    "leu_algum_trecho": 6,
+    "leu_algum_trecho": 7,
     "folheou": 4,
-    "so_rolou": 2
+    "so_rolou": 3
    },
-   "chegaram_prologo": 11,
-   "leram_prologo": 4,
-   "chegaram_cap1": 8,
-   "leram_cap1": 4
+   "chegaram_prologo": 13,
+   "leram_prologo": 5,
+   "chegaram_cap1": 9,
+   "leram_cap1": 5
   }
  },
  "chegada_de_quem_leu_8_ou_mais": {
@@ -228,11 +254,11 @@
   "30/10 tarde": 1
  },
  "alcance_leitores_por_capitulo": {
-  "prólogo": 32,
-  "cap 1": 20,
-  "cap 2": 14,
-  "cap 3": 15,
-  "cap 4": 12,
+  "prólogo": 34,
+  "cap 1": 21,
+  "cap 2": 15,
+  "cap 3": 16,
+  "cap 4": 13,
   "cap 5": 12,
   "cap 6": 12,
   "cap 7": 10,
@@ -249,9 +275,9 @@
  },
  "concluiram_por_capitulo": {
   "prólogo": 0,
-  "cap 1": 15,
-  "cap 2": 13,
-  "cap 3": 13,
+  "cap 1": 16,
+  "cap 2": 14,
+  "cap 3": 14,
   "cap 4": 12,
   "cap 5": 12,
   "cap 6": 10,
@@ -269,10 +295,11 @@
  },
  "onde_pararam_ultimo_capitulo": {
   "só abriu": 10,
-  "prólogo": 10,
+  "prólogo": 11,
   "cap 1": 6,
   "cap 2": 1,
   "cap 3": 2,
+  "cap 4": 1,
   "cap 6": 3,
   "cap 7": 1,
   "cap 9": 1,
@@ -281,58 +308,58 @@
  },
  "tempo_por_capitulo": {
   "prólogo": {
-   "leitores": 26,
-   "min_mediana": 1.8,
+   "leitores": 27,
+   "min_mediana": 2.3,
    "min_quartis": [
     0.2,
-    2.9
+    3.7
    ],
    "min_esperado_180ppm": 4.0,
-   "ppm_mediana": 421.0,
+   "ppm_mediana": 319,
    "passou_batido_ppm_acima_600": 12
   },
   "cap 1": {
-   "leitores": 14,
-   "min_mediana": 0.6,
+   "leitores": 15,
+   "min_mediana": 0.8,
    "min_quartis": [
     0.2,
-    6.8
+    6.2
    ],
    "min_esperado_180ppm": 4.4,
-   "ppm_mediana": 1645.0,
+   "ppm_mediana": 1047,
    "passou_batido_ppm_acima_600": 8
   },
   "cap 2": {
-   "leitores": 8,
-   "min_mediana": 2.5,
+   "leitores": 9,
+   "min_mediana": 2.6,
    "min_quartis": [
     0.1,
-    7.8
+    7.6
    ],
    "min_esperado_180ppm": 3.8,
-   "ppm_mediana": 271.0,
+   "ppm_mediana": 263,
    "passou_batido_ppm_acima_600": 3
   },
   "cap 3": {
-   "leitores": 7,
-   "min_mediana": 3.1,
+   "leitores": 8,
+   "min_mediana": 4.3,
    "min_quartis": [
-    0.1,
-    6.8
+    0.2,
+    8.1
    ],
    "min_esperado_180ppm": 3.7,
-   "ppm_mediana": 218,
+   "ppm_mediana": 169.5,
    "passou_batido_ppm_acima_600": 3
   },
   "cap 4": {
-   "leitores": 7,
-   "min_mediana": 1.5,
+   "leitores": 8,
+   "min_mediana": 2.1,
    "min_quartis": [
     0.3,
-    14.5
+    11.9
    ],
    "min_esperado_180ppm": 5.9,
-   "ppm_mediana": 713,
+   "ppm_mediana": 550.0,
    "passou_batido_ppm_acima_600": 4
   },
   "cap 5": {
@@ -474,9 +501,9 @@
    "min_lidos_mediana": 0
   },
   "opiniao": {
-   "leitores": 29,
-   "chegaram_cap1": 18,
-   "chegaram_cap4": 11,
+   "leitores": 31,
+   "chegaram_cap1": 19,
+   "chegaram_cap4": 12,
    "chegaram_cap8": 8,
    "chegaram_fim": 7,
    "min_lidos_mediana": 1.4
@@ -508,21 +535,21 @@
  },
  "abertura": {
   "app": {
-   "navegador": 105
+   "navegador": 107
   },
   "tema": {
    "claro": 57,
-   "escuro": 48
+   "escuro": 50
   },
   "toque": {
-   "True": 73,
+   "True": 75,
    "False": 32
   },
   "origem": {
-   "direto": 105
+   "direto": 107
   },
   "entrou_por": {
-   "inicio": 88,
+   "inicio": 90,
    "#cap-1": 7,
    "#cap-2": 5,
    "#cap-7": 3,
@@ -531,55 +558,55 @@
   },
   "retorno": {
    "True": 62,
-   "False": 43
+   "False": 45
   },
   "versao": {
-   "v10": 49,
+   "v10": 51,
    "v6": 35,
    "v7": 20,
    "v9": 1
   },
   "largura": {
-   "361-430": 61,
+   "361-430": 63,
    "768+": 32,
    "431-767": 8,
    "até 360": 4
   }
  },
  "movimento_minutos": {
-  "None": 165.3,
+  "None": 198.1,
   "apoiado": 142.8,
   "na_mao_parado": 24.2,
   "veiculo_ou_balanco": 17.5,
   "andando": 2.0
  },
  "saiu_do_app_por_capitulo": {
-  "prólogo": 55,
+  "prólogo": 57,
   "fim": 16,
   "cap 1": 9,
-  "cap 4": 5,
+  "cap 4": 10,
   "cap 15": 3,
   "cap 6": 5,
   "cap 10": 1,
   "cap 2": 6,
-  "cap 3": 2,
+  "cap 3": 7,
   "cap 8": 1,
   "cap 7": 10
  },
  "motivo_fim_de_trecho_por_capitulo": {
   "prólogo": {
    "fechou": 8,
-   "mudou": 35,
+   "mudou": 37,
    "saiu_do_app": 28
   },
   "cap 1": {
-   "mudou": 22,
+   "mudou": 23,
    "saiu_do_app": 6,
    "fechou": 1
   },
   "cap 4": {
    "mudou": 10,
-   "saiu_do_app": 5
+   "saiu_do_app": 10
   },
   "cap 5": {
    "mudou": 8
@@ -589,12 +616,12 @@
    "mudou": 4
   },
   "cap 2": {
-   "mudou": 12,
+   "mudou": 13,
    "saiu_do_app": 3
   },
   "cap 3": {
-   "mudou": 12,
-   "saiu_do_app": 1
+   "mudou": 13,
+   "saiu_do_app": 6
   },
   "cap 6": {
    "mudou": 5,
@@ -638,10 +665,10 @@
   }
  },
  "sessoes": {
-  "n": 31,
-  "minutos_mediana": 6.0,
+  "n": 32,
+  "minutos_mediana": 4.7,
   "cap_final": {
-   "prólogo": 14,
+   "prólogo": 15,
    "capa": 5,
    "fim": 3,
    "cap 1": 2,
@@ -655,19 +682,19 @@
  },
  "confira": {
   "cap 1": {
-   "primeira_tentativa": 3,
-   "acertou_de_primeira": 1,
-   "toques": 6
-  },
-  "cap 2": {
-   "primeira_tentativa": 2,
-   "acertou_de_primeira": 2,
-   "toques": 2
-  },
-  "cap 3": {
-   "primeira_tentativa": 3,
+   "primeira_tentativa": 4,
    "acertou_de_primeira": 1,
    "toques": 7
+  },
+  "cap 2": {
+   "primeira_tentativa": 3,
+   "acertou_de_primeira": 3,
+   "toques": 3
+  },
+  "cap 3": {
+   "primeira_tentativa": 4,
+   "acertou_de_primeira": 1,
+   "toques": 8
   },
   "cap 4": {
    "primeira_tentativa": 2,
@@ -683,19 +710,19 @@
  "interacoes": {
   "aposta_prologo": {
    "quase todas": 6,
-   "nenhuma": 4,
-   "algumas": 3
+   "algumas": 4,
+   "nenhuma": 4
   },
   "aposta_widget": {
-   "cap 2: primeira": 2,
-   "cap 2: segunda": 2,
+   "cap 2: primeira": 3,
+   "cap 2: segunda": 3,
    "cap 2: as duas": 1
   },
   "contexto": {
-   "casa": 4
+   "casa": 5
   },
   "nana_notou": {
-   "False": 2,
+   "False": 3,
    "True": 1
   },
   "pensar_escreveu": {
@@ -823,11 +850,15 @@
   "2026-12-12": {
    "leitores": 1,
    "eventos": 2
+  },
+  "2026-12-27": {
+   "leitores": 2,
+   "eventos": 60
   }
  },
  "minutos_lidos_por_hora_do_dia": {
-  "00h": 64.1,
-  "01h": 31.0,
+  "00h": 96.8,
+  "01h": 31.1,
   "02h": 2.5,
   "05h": 0.7,
   "06h": 1.8,
@@ -848,22 +879,22 @@
  },
  "erros_js": {},
  "eventos_por_tipo": {
-  "capitulo_chegou": 328,
-  "capitulo_tempo": 228,
-  "capitulo_concluido": 149,
-  "saiu_do_app": 139,
-  "livro_aberto": 105,
-  "voltou_ao_app": 64,
-  "letra_miuda_vista": 47,
-  "sessao_fim": 31,
-  "confira": 18,
-  "aposta_prologo": 13,
-  "mapa_aberto": 10,
-  "aposta": 5,
+  "capitulo_chegou": 334,
+  "capitulo_tempo": 243,
+  "capitulo_concluido": 152,
+  "saiu_do_app": 151,
+  "livro_aberto": 107,
+  "voltou_ao_app": 74,
+  "letra_miuda_vista": 48,
+  "sessao_fim": 32,
+  "confira": 21,
+  "aposta_prologo": 14,
+  "mapa_aberto": 12,
+  "aposta": 7,
+  "contexto": 5,
   "mapa_pulou": 4,
   "asterisco_tocado": 4,
-  "contexto": 4,
-  "nana": 3,
+  "nana": 4,
   "whatsapp": 3,
   "pensar": 2,
   "maquina_volta": 1,
