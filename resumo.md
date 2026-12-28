@@ -1,4 +1,4 @@
-# Leitura do livro — 2026-12-28 08:42 (Brasília)
+# Leitura do livro — 2026-12-28 19:34 (Brasília)
 
 **45 leitores** (fora você e 5 robôs prováveis). 12 voltaram em outro dia.
 
@@ -7,7 +7,7 @@ Perfis: robo_provavel 5, so_abriu 10, so_rolou 6, folheou 13, leu_algum_trecho 1
 ## Agora
 
 - ultimas 3h: 0 leitores, 0.0 min lidos, chegaram em –, leram de verdade –, último evento –
-- ultimas 24h: 1 leitores, 0.1 min lidos, chegaram em {'prólogo': 1, 'cap 1': 1}, leram de verdade –, último evento 27/12 11:12
+- ultimas 24h: 0 leitores, 0.0 min lidos, chegaram em –, leram de verdade –, último evento –
 
 ## Até onde chegaram
 
