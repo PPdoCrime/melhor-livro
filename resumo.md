@@ -1,4 +1,4 @@
-# Leitura do livro — 2027-01-02 03:35 (Brasília)
+# Leitura do livro — 2027-01-02 13:21 (Brasília)
 
 **45 leitores** (fora você e 5 robôs prováveis). 12 voltaram em outro dia.
 
